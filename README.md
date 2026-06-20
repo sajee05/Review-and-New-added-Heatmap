@@ -1,5 +1,13 @@
 # Review and New Added Heatmap for Anki
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sajee05/Review-and-New-added-Heatmap/main/ss1.png" alt="Heatmap Screenshot 1" style="max-width: 100%; border-radius: 8px;">
+  <br><br>
+  <img src="https://raw.githubusercontent.com/sajee05/Review-and-New-added-Heatmap/main/ss2.png" alt="Heatmap Screenshot 2" style="max-width: 100%; border-radius: 8px;">
+</div>
+
+<br>
+
 **Original Add-on:** [Review Heatmap](https://ankiweb.net/shared/info/1771074083)  
 **Original Author:** [Glutanimate](https://github.com/glutanimate)
 
@@ -28,8 +36,5 @@ When I develop bug fixes, create new features, or compatibility for New Anki, yo
 ---
 
 ## ⚠️ Note on Updates
-Add-ons will occasionally be broken when the official Anki gets a major update. I might not always be able to fix them immediately, because I don't update my Anki due to hectic deadlines and prefer to stick to my current workflow. 
-
-In that case, you are highly encouraged to fork this repository, make the changes yourself, and keep the add-on alive for the community! 
-
-Thank you!
+Add-ons will occasionally be broken when the official Anki gets a major update.
+In that case, you are highly encouraged to [fork this repository](https://github.com/sajee05/Review-and-New-added-Heatmap/), make the changes yourself, and keep the add-on alive for the community! 
