@@ -1,0 +1,17 @@
+{
+    "conflicts": [
+        "new_added_heatmap",
+        "1722241614",
+        "723520343"
+    ],
+    "homepage": "https://github.com/glutanimate/new-added-heatmap",
+    "mod": 1656553428,
+    "name": "Review and New Added Heatmap",
+    "min_point_version": 49,
+    "max_point_version": 54,
+    "branch_index": 1,
+    "disabled": false,
+    "hint": "",
+    "mark_color": "#000000",
+    "update_enabled": true
+}
